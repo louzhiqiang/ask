@@ -2,23 +2,24 @@
 
 从小红书热门育儿博主的公开笔记整理而来：视频文字稿（ASR 自动转写，可能有错字）+ 每条笔记前 20 条热门评论 + 观点/痛点分析。
 
-最后更新：2026-11-03
+最后更新：2026-12-02
 
 ## 博主
 
 | 博主 | 主页 | 已收录笔记 | 已转写文字稿 | 已抓评论笔记 |
 |---|---|---|---|---|
-| 蔡优格吖~ | https://xhslink.cn/o/6pAqf7eGYMg | 171 | 171 | 171 |
-| Richie老师 | https://www.xiaohongshu.com/user/profile/62e240c7000000001f004c1f | 400 | 400 | 400 |
-| 魏爸育儿计划 | https://www.xiaohongshu.com/user/profile/5efc3d9f0000000001006a66 | 600（视频 555） | 555 | 206 |
-| 阳子说育儿 | https://www.xiaohongshu.com/user/profile/61beedeb000000001000e98a | 630（视频 627，约12万粉） | 627 | 170 |
-| 吉祥的家庭智慧 | https://www.xiaohongshu.com/user/profile/62249dfc000000001000409e | 1176（视频 1174，约7.7万粉） | 1172 | 50（其中 9 篇收录前20热评） |
+| 蔡优格吖~ | https://xhslink.cn/o/6pAqf7eGYMg | 175 | 175 | 175 |
+| Richie老师 | https://www.xiaohongshu.com/user/profile/62e240c7000000001f004c1f | 429 | 429 | 429 |
+| 魏爸育儿计划 | https://www.xiaohongshu.com/user/profile/5efc3d9f0000000001006a66 | 629（视频 584） | 584 | 227 |
+| 阳子说育儿 | https://www.xiaohongshu.com/user/profile/61beedeb000000001000e98a | 658（视频 655，约12万粉） | 655 | 175 |
+| 吉祥的家庭智慧 | https://www.xiaohongshu.com/user/profile/62249dfc000000001000409e | 1207（视频 1205，约7.7万粉） | 1203 | 50（其中 9 篇收录前20热评） |
+| 范爸爸和范妈妈 | https://www.xiaohongshu.com/user/profile/62f76fed000000001f0063b5 | 253（视频 253） | 251 | 253（其中 12 篇收录前20热评） |
 
-说明：Richie老师 仅收录最新 400 条、魏爸育儿计划 仅收录最新 600 条、阳子说育儿 收录全部 630 条；魏爸评论抓取至约 #305（≥10 赞且 ≥50 评），阳子从第 41 篇起仅打开点赞 ≥300 的笔记，且评论数 ≥50 才收录前 20 热评。
+说明：本库收录各博主当前全部笔记（蔡优格吖~ 175 条、Richie老师 429 条、魏爸育儿计划 629 条、阳子说育儿 658 条、吉祥的家庭智慧 1207 条、范爸爸和范妈妈 253 条）。评论规则：评论数 ≥50 才收录前 20 热评；魏爸历史上另要求点赞 ≥10，评论尚未全部补齐（部分达标笔记仍待补抓）；阳子从第 41 篇起仅打开点赞 ≥300 的笔记；吉祥预筛为点赞 <100 的笔记未打开；范收录全部笔记，评论数 ≥50 才收录前20热评（无点赞预筛）。
 
 ## 目录结构
 
-每个博主一个文件夹（caiyouge / richie / weiba / yangzi / jixiang）：
+每个博主一个文件夹（caiyouge / richie / weiba / yangzi / jixiang / fan）：
 
 - `raw/transcripts/`：每条视频的原始转写文本 `NNN_标题.txt`
 - `raw/comments/`：每条笔记的评论原始数据（JSON，前 20 条热评；不足 50 条的记 `skipped: lt50`）

@@ -1,0 +1,10 @@
+{
+ "index": 77,
+ "title": "勇敢不是逞强，而是有分寸的坚强",
+ "likes": "91",
+ "noteId": "6a3d4e23000000001702bb12",
+ "url": "https://www.xiaohongshu.com/explore/6a3d4e23000000001702bb12?xsec_token=AB27ZSvbX38ck1utY1KZ0bmNtIwy27EkNGt5NfXWkFRck=&xsec_source=pc_user",
+ "type": "video",
+ "status": "failed",
+ "error": "ERROR: [XiaoHongShu] 6a3d4e23000000001702bb12: Unable to download webpage: HTTPSConnectionPool(host='www.rednote.com', port=443): Read timed out. (read timeout=30.0) (caused by TransportError(\"HTTPSConnectionPool(host='www.rednote.com', port=443): Read timed out. (read timeout=30.0)\"))"
+}
